@@ -1,0 +1,6 @@
+{
+  "name": "REACH Contact Training Platform",
+  "description": "Module 3 of Project REACH (Kerala Revenue Department & ILDM): Contact Training Application Platform with automated 4-stage merit-and-equity selection, fault-tolerant exams, digital approvals, live attendance, QR-verifiable certificates, HR intelligence, and immutable audit trail powered by Python 3.11 and SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
